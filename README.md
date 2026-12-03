@@ -8,6 +8,7 @@ The solutions for leetcode are pushed here.
 | ------- |
 | [0463-island-perimeter](https://github.com/Hemanth-krishna7/LeetCode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Hemanth-krishna7/LeetCode/tree/master/0733-flood-fill) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Hemanth-krishna7/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2685-count-the-number-of-complete-components](https://github.com/Hemanth-krishna7/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
@@ -22,6 +23,7 @@ The solutions for leetcode are pushed here.
 | [0463-island-perimeter](https://github.com/Hemanth-krishna7/LeetCode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Hemanth-krishna7/LeetCode/tree/master/0733-flood-fill) |
 | [1096-brace-expansion-ii](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1096-brace-expansion-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [2685-count-the-number-of-complete-components](https://github.com/Hemanth-krishna7/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/Hemanth-krishna7/LeetCode/tree/master/3310-remove-methods-from-project) |
@@ -38,6 +40,7 @@ The solutions for leetcode are pushed here.
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2685-count-the-number-of-complete-components](https://github.com/Hemanth-krishna7/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/Hemanth-krishna7/LeetCode/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Hemanth-krishna7/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -664,4 +667,12 @@ The solutions for leetcode are pushed here.
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Hemanth-krishna7/LeetCode/tree/master/3934-smallest-unique-subarray) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
