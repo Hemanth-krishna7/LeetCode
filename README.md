@@ -46,6 +46,7 @@ The solutions for leetcode are pushed here.
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Hemanth-krishna7/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/Hemanth-krishna7/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/Hemanth-krishna7/LeetCode/tree/master/3310-remove-methods-from-project) |
