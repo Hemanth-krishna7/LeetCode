@@ -469,6 +469,7 @@ The solutions for leetcode are pushed here.
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Hemanth-krishna7/LeetCode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Hemanth-krishna7/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -776,4 +777,8 @@ The solutions for leetcode are pushed here.
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Hemanth-krishna7/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Hemanth-krishna7/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
